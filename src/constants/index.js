@@ -10,7 +10,7 @@ export const PROFILE = {
   },
 };
 
-export const HERO_CONTENT = `Full stack engineer who builds web apps and AI automation: voice agents that make sales calls, chatbots that bring in leads, and the back-end systems behind them.`;
+export const HERO_CONTENT = `Full stack engineer building end-to-end web platforms and AI automation—shipping internal tools, conversational agents, and resilient backend pipelines that drive measurable growth.`;
 
 export const ABOUT_PARAGRAPHS = [
   `I am a dedicated full stack developer and software engineer with a strong foundation in both front-end and back-end technologies. Through my diverse experiences, I've developed a passion for creating efficient and user-friendly web applications.`,
